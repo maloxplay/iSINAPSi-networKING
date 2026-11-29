@@ -1,0 +1,84 @@
+name: Segnala un problema
+description: Qualcosa non funziona come previsto in iSINAPSi networKING
+title: "[Bug] "
+labels: ["bug", "da verificare"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie per la segnalazione! iSINAPSi networKING è in alpha e ogni problema segnalato ci aiuta.
+        **Attenzione alla privacy:** registri ed esportazioni contengono indirizzi IP e MAC, nomi dei dispositivi, nomi dei clienti e contenuto delle sessioni. Oscurali prima di incollarli. Non incollare mai password, chiavi o community SNMP.
+        Per una vulnerabilità di sicurezza non usare questo modulo: segui SECURITY.md.
+  - type: input
+    id: versione
+    attributes:
+      label: Versione di iSINAPSi networKING
+      description: La trovi nella pagina Informazioni.
+      placeholder: "es. 0.1.0-alpha7"
+    validations:
+      required: true
+  - type: dropdown
+    id: piattaforma
+    attributes:
+      label: Sistema
+      options:
+        - Windows 11 x64
+        - Windows 11 ARM64 (emulazione x64)
+        - Windows 10 x64
+        - macOS Intel (osx-x64)
+        - macOS Apple Silicon (osx-arm64)
+        - Altro (specificare nella descrizione)
+    validations:
+      required: true
+  - type: dropdown
+    id: modulo
+    attributes:
+      label: Modulo interessato
+      multiple: true
+      options:
+        - Dispositivi (scansione)
+        - Terminale e sessioni (SSH, Telnet, seriale)
+        - Scheda di rete
+        - Diagnostica (ping, traceroute, DNS, HTTP/TLS)
+        - Manutenzione rete
+        - Speed test
+        - Subnet, VLAN e WoL
+        - Informazioni / licenza / primo avvio
+        - Esportazioni (CSV, HTML, PDF)
+        - Interfaccia in generale
+    validations:
+      required: true
+  - type: textarea
+    id: descrizione
+    attributes:
+      label: Cosa è successo
+      description: Descrivi il problema e cosa ti aspettavi.
+    validations:
+      required: true
+  - type: textarea
+    id: passaggi
+    attributes:
+      label: Passaggi per riprodurlo
+      placeholder: |
+        1. Apri il modulo ...
+        2. Premi ...
+        3. Compare ...
+    validations:
+      required: false
+  - type: textarea
+    id: log
+    attributes:
+      label: Estratto del registro
+      description: "Cartella iSINAPSi-networKING-Dati\\Log accanto all'eseguibile (portable) oppure %APPDATA%\\iSINAPSi-networKING\\Log. Oscura i dati personali."
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: verifiche
+    attributes:
+      label: Verifiche
+      options:
+        - label: Ho oscurato dati personali, indirizzi e nomi dei clienti.
+          required: true
+        - label: Ho usato il programma solo su reti e apparati miei o per i quali ho l'autorizzazione.
+          required: true

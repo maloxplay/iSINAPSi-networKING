@@ -1,0 +1,3 @@
+5ff5a13202aeba2187e51477289b2da71a13bb262ba3b1adcc3960acd8830586  iSINAPSi-networKING-Portable-0.1.0-alpha7-osx-arm64.zip
+d73ce3b151e6ab638e55a140a8a206281084f8ad5cd62e90707defb53bc8ca22  iSINAPSi-networKING-Portable-0.1.0-alpha7-osx-x64.zip
+7afc33e764d834bdfc580abaf023ee1ddaae2a89b80a210c374abe4a5def420d  iSINAPSi-networKING-Portable-0.1.0-alpha7-win-x64.zip

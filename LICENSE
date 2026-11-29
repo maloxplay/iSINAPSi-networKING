@@ -1,0 +1,96 @@
+iSINAPSi™ networKING™ 0.1.0-alpha7 - software gratuito
+Contratto di licenza d'uso gratuita per l'utente finale (EULA)
+Autore, titolare dei diritti e Licenziante: iSINAPSi
+iSINAPSi · powered by Manuele overnext
+Testo della licenza: versione 1.3 del 29/11/2026 (1.3: accettazione obbligatoria al primo avvio; §17 con le versioni portable per macOS. 1.2: §8.1 aggiornato con manutenzione rete, speed test, DNS/DNSSEC e timbro; nuovo §8.6 sui servizi di speed test. 1.1: sonde della scansione approfondita, campi della scheda di rete, report PDF)
+
+Leggere con attenzione prima di installare, avviare o usare il Software. Installando, avviando o usando il Software si accettano le condizioni che seguono. Chi non le accetta non deve installare, avviare né usare il Software e deve eliminarne ogni copia. Al primo avvio il Software chiede due accettazioni distinte e obbligatorie: il presente contratto (incluse l'esclusione di garanzia del punto 6 e la limitazione di responsabilità del punto 7) e, separatamente, l'approvazione specifica delle clausole indicate in fondo ai sensi degli artt. 1341 e 1342 c.c.; senza entrambe il Software non si avvia. L'accettazione è registrata nel file Accettazione.txt della cartella dati.
+
+QUESTA È UNA VERSIONE ALPHA DI PROVA: può contenere errori anche gravi. Usarla solo per prove, su reti e apparati per i quali si è autorizzati, con la possibilità di ripristinare manualmente la configurazione.
+
+1. AUTORE, TITOLARE DEI DIRITTI E IDEATORE
+1.1 iSINAPSi networKING ("il Software") è un'opera di iSINAPSi. iSINAPSi è l'autore del Software, il titolare esclusivo dei diritti di utilizzazione economica e di ogni altro diritto di proprietà intellettuale sul Software e il soggetto che ne concede la licenza ("il Licenziante").
+1.2 Manuele overnext è l'ideatore del Software. La dicitura "iSINAPSi · powered by Manuele overnext" non concede all'utente alcun diritto e non comporta obblighi o garanzie di Manuele overnext nei confronti dell'utente.
+1.3 Per "Software" si intende il programma in ogni versione e forma (installata, portable o altra) e per qualsiasi sistema operativo, compresi aggiornamenti, moduli, testi, immagini, icone, loghi e documentazione, esclusi i componenti di terze parti indicati al punto 11.
+1.4 Il Software è tutelato dalla legge italiana sul diritto d'autore (legge 22 aprile 1941, n. 633, in particolare art. 2, n. 8, e artt. 64-bis e seguenti), dalle norme dell'Unione Europea e dalle convenzioni internazionali. Il Software è concesso in licenza, non venduto. Tutti i diritti non espressamente concessi restano riservati al Licenziante.
+
+2. LICENZA D'USO GRATUITA
+2.1 Il Licenziante concede all'utente, gratuitamente e a tempo indeterminato, una licenza non esclusiva, non trasferibile e non sublicenziabile per installare e usare il Software, per scopi personali o professionali, alle condizioni del punto 8.
+2.2 La licenza non richiede pagamenti né registrazione e non dà diritto ad assistenza, manutenzione, correzioni o aggiornamenti. Il Licenziante può modificare, sospendere o interrompere in qualsiasi momento lo sviluppo e la distribuzione del Software.
+2.3 La versione installata e la versione portable sono lo stesso Software, regolate dal presente contratto.
+
+3. RIDISTRIBUZIONE
+3.1 È consentito copiare e distribuire a terzi i file ufficiali del Software (programma di installazione, eseguibile portable e archivio zip, così come pubblicati dal Licenziante) solo se: a) restano integri e non modificati, con il presente contratto e le note sui diritti; b) la distribuzione è gratuita, senza corrispettivo nemmeno indiretto e senza inserimento in pacchetti o programmi di installazione di terzi; c) non si lascia intendere che il distributore sia autorizzato, sponsorizzato o affiliato al Licenziante o a Manuele overnext.
+3.2 Ogni altra forma di distribuzione richiede il consenso scritto del Licenziante. Chi riceve il Software da canali non ufficiali dovrebbe verificarne l'impronta SHA-256 pubblicata dal Licenziante.
+
+4. LIMITAZIONI
+Salvo quanto consentito dal punto 3 e dai diritti inderogabili del punto 5, non è consentito:
+a) vendere, noleggiare, prestare a titolo oneroso, cedere o sublicenziare il Software;
+b) modificare, tradurre, adattare o trasformare il Software o crearne opere derivate;
+c) decompilare, disassemblare o effettuare il reverse engineering del Software;
+d) rimuovere o alterare nomi, segni distintivi, loghi, la dicitura "iSINAPSi · powered by Manuele overnext", le note sui diritti o le informazioni di versione, anche nei report generati;
+e) usare il Software per attività illecite, per accedere senza autorizzazione a sistemi informatici o telematici, per intercettare comunicazioni altrui o per disturbare il funzionamento di reti e servizi;
+f) usare i nomi e i segni distintivi del Licenziante o di Manuele overnext in modo da far credere a un'approvazione o a un'affiliazione.
+
+5. DIRITTI INDEROGABILI DELL'UTENTE
+5.1 Nessuna clausola limita i diritti che la legge riconosce in modo inderogabile a chi ha il diritto di usare il Software, in particolare quelli degli artt. 64-ter, commi 2 e 3, e 64-quater della legge 633/1941 (copia di riserva, studio del funzionamento, interoperabilità nei limiti di legge).
+5.2 Ai sensi dell'art. 64-ter, comma 1, L. 633/1941, le parti convengono che la correzione degli errori del Software è riservata al Licenziante.
+
+6. ESCLUSIONE DI GARANZIA
+6.1 Il Software è fornito gratuitamente "così com'è" e "come disponibile", in versione alpha. Nei limiti massimi consentiti dalla legge, il Licenziante non presta garanzie di alcun tipo, espresse o implicite, comprese quelle di assenza di errori, funzionamento ininterrotto, idoneità a uno scopo particolare, compatibilità con apparati, driver o configurazioni specifiche, completezza e accuratezza dei risultati di scansioni, misure, test e del tipo di dispositivo dedotto (che è indicativo).
+6.2 Restano salvi i diritti che la legge riconosce in modo inderogabile al consumatore.
+
+7. LIMITAZIONE DI RESPONSABILITÀ
+7.1 Nei limiti massimi consentiti dalla legge, il Licenziante non risponde dei danni diretti o indiretti derivanti dall'uso o dal mancato uso del Software, compresi la perdita di connettività, la configurazione errata di schede di rete o apparati, l'interruzione di servizi di rete, la perdita o il danneggiamento di dati e configurazioni, l'interruzione dell'attività e il mancato guadagno.
+7.2 La limitazione del punto 7.1 non si applica: a) ai danni causati con dolo o colpa grave del Licenziante (art. 1229, primo comma, c.c.); b) alla violazione di obblighi derivanti da norme di ordine pubblico (art. 1229, secondo comma, c.c.); c) ai danni alla vita, all'integrità fisica o alla salute; d) alla responsabilità per danno da prodotti difettosi nei limiti in cui la legge vieta di escluderla (art. 124 del Codice del consumo); e) a ogni altro caso in cui la legge, anche a tutela del consumatore (artt. 33 e 36 del Codice del consumo), non consente di escluderla o limitarla.
+7.3 Prima di modificare la configurazione di una scheda di rete o di un apparato l'utente deve annotare la configurazione attuale e assicurarsi di poterla ripristinare anche senza il Software.
+
+8. USO SU RETI E APPARATI: AUTORIZZAZIONE E RESPONSABILITÀ
+8.1 Il Software è uno strumento per tecnici di rete. Su richiesta dell'utente, tra l'altro: invia ping e richieste ARP agli indirizzi indicati, apre connessioni TCP verso le porte indicate e ne legge il messaggio di benvenuto (banner), il titolo delle pagine web e il certificato TLS, interroga il DNS; nella scansione approfondita invia anche richieste NetBIOS (UDP 137), mDNS e SSDP/UPnP in multicast sulla rete locale e, solo se l'utente fornisce una community, richieste SNMP v2c in sola lettura (UDP 161), al ritmo massimo impostato dall'utente; apre sessioni SSH, Telnet e seriali verso gli apparati indicati e invia i comandi digitati dall'utente; dopo conferma e con i privilegi di amministratore modifica indirizzo IP, maschera, gateway, DNS, suffisso DNS, MTU, metrica, indirizzi aggiuntivi, protocollo IPv6, VLAN ID (se esposto dal driver) e abilitazione delle schede di rete del computer, anche in modo temporaneo con ritorno automatico; legge lo stato delle schede, anche disattivate, e le riattiva su richiesta; genera report CSV, HTML e PDF; invia pacchetti Wake-on-LAN; esegue test HTTP/HTTPS e legge i certificati TLS; dopo conferma e con i privilegi di amministratore svuota la cache ARP, reimposta lo stack di rete di Windows (Winsock e TCP/IP, con salvataggio preventivo della configurazione) e modifica il file hosts con copia di backup; elenca i profili Wi-Fi salvati senza leggerne le chiavi; misura la velocità della connessione Internet verso server pubblici e la velocità della rete locale fra due computer con un server temporaneo protetto da token, aprendo una regola temporanea del firewall di Windows solo su richiesta; interroga server DNS anche pubblici e ne riporta lo stato DNSSEC; aggiunge ai report il timbro del tecnico indicato dall'utente. Alcune operazioni possono interrompere la connettività del computer o di altri dispositivi.
+8.2 Le scansioni, i test e gli accessi vanno eseguiti solo su reti e apparati propri o per i quali l'utente ha ottenuto l'autorizzazione di chi li gestisce, nei limiti di tale autorizzazione. L'utente rispetta le norme penali sull'accesso abusivo a sistemi informatici o telematici (art. 615-ter c.p.), sulla detenzione e diffusione abusiva di codici di accesso (art. 615-quater c.p.) e sull'intercettazione di comunicazioni (artt. 617-quater e 617-quinquies c.p.), oltre alle condizioni contrattuali dei fornitori di connettività.
+8.3 Le funzioni di sicurezza del Software sono e resteranno in sola lettura: il Software può segnalare porte a rischio o la possibile presenza di credenziali predefinite, ma non tenta accessi con credenziali che l'utente non ha inserito, non esegue attacchi a dizionario né sfrutta vulnerabilità.
+8.4 L'elenco dei dispositivi, i registri delle sessioni, i report e le catture possono contenere dati personali (per esempio indirizzi IP e MAC, nomi dei dispositivi, contenuto delle sessioni). L'utente ne è titolare o responsabile del trattamento ai sensi del Regolamento (UE) 2016/679 e li tratta di conseguenza.
+8.5 Nei limiti di legge, l'utente tiene indenne il Licenziante dalle pretese di terzi derivanti dall'uso del Software in violazione di questo punto 8.
+8.6 Gli speed test Internet usano servizi di terzi (Cloudflare, server LibreSpeed pubblici o indicati dall'utente), soggetti ai rispettivi termini; trasferiscono quantità significative di dati, che possono incidere su connessioni a consumo. I risultati sono indicativi e non costituiscono misura certificata (per esempio ai fini delle delibere AGCOM).
+
+9. CREDENZIALI E SICUREZZA
+9.1 Il Software non salva password né passphrase in file: se l'utente lo chiede, le salva nell'archivio credenziali del sistema operativo (su Windows: Gestione credenziali di Windows, a nome dell'utente). Le impronte delle chiavi degli host SSH sono salvate nella cartella dati per riconoscere un apparato già visto e segnalare una chiave cambiata.
+9.2 Telnet trasmette credenziali e comandi in chiaro: il Software lo segnala e l'utente lo usa sotto la propria responsabilità.
+
+10. DATI, CONNESSIONI E PRIVACY
+10.1 Il Software non contiene telemetria, pubblicità né componenti di tracciamento e non invia dati al Licenziante. Si collega in rete solo verso le destinazioni indicate dall'utente o necessarie alla funzione richiesta (per esempio il server DNS configurato nel sistema).
+10.2 I dati del Software (sessioni senza password, profili delle schede, storico dei dispositivi rilevati, impronte SSH, registri ed esportazioni) sono salvati in locale: nella versione installata in %APPDATA%\iSINAPSi-networKING, nella versione portable nella cartella "iSINAPSi-networKING-Dati" accanto all'eseguibile (o nel profilo, se quella cartella non è scrivibile). Si eliminano cancellando la cartella; le password salvate si eliminano dal Software o da Gestione credenziali di Windows.
+10.3 Il database dei produttori (OUI) proviene dal registro pubblico dell'IEEE ed è incluso nel Software; nessuna richiesta esterna è fatta per riconoscere i produttori.
+
+11. COMPONENTI DI TERZE PARTI
+11.1 Il Software include componenti di terze parti distribuiti con le rispettive licenze (MIT, Apache-2.0 e altre), elencati con le relative note nel file TERZE-PARTI.txt e nella pagina Informazioni del Software. Per tali componenti prevalgono le rispettive licenze.
+11.2 Il Software non include Npcap, Wireshark né iperf3: se presenti sul computer può rilevarli e avviarli; il loro uso è regolato dalle rispettive licenze, che l'utente accetta con il loro produttore.
+
+12. AGGIORNAMENTI
+Il Software non si aggiorna automaticamente e non scarica componenti. Le nuove versioni possono essere accompagnate da una nuova versione del presente contratto; ogni copia è regolata dal contratto che la accompagna.
+
+13. NOMI E MARCHI
+iSINAPSi™ e networKING™ sono marchi d'uso di iSINAPSi (non registrati: il simbolo ™ non indica una registrazione); "networKING" va usato solo nella forma completa "iSINAPSi networKING". L'icona "iS" e i loghi sono segni distintivi di iSINAPSi. Windows è un marchio di Microsoft Corporation; Cisco è un marchio di Cisco Systems, Inc.; MikroTik e RouterOS appartengono a SIA Mikrotīkls; Ubiquiti e UniFi a Ubiquiti Inc.; Starlink a Space Exploration Technologies Corp.; Wireshark alla Wireshark Foundation; Npcap e Nmap a Nmap Software LLC; IEEE a The Institute of Electrical and Electronics Engineers, Inc. Gli altri marchi citati appartengono ai rispettivi titolari. Il Software non è affiliato a nessuno di questi soggetti, né sponsorizzato o approvato da essi; in particolare non è affiliato a Famatech Corp. né ai suoi prodotti.
+
+14. DURATA E RISOLUZIONE
+14.1 Il presente contratto dura a tempo indeterminato. L'utente può farlo cessare in qualsiasi momento eliminando tutte le copie del Software.
+14.2 In caso di violazione dei punti 3, 4 o 8 la licenza si risolve di diritto (art. 1456 c.c.) quando il Licenziante comunica all'utente che intende avvalersi di questa clausola. Alla cessazione l'utente deve eliminare tutte le copie. I punti 1, 5, 6, 7, 8.5, 11, 13, 15 e 16 restano validi anche dopo la cessazione.
+
+15. LEGGE APPLICABILE E FORO COMPETENTE
+15.1 Il presente contratto è regolato dalla legge italiana. Al consumatore residente in un altro Stato restano le tutele inderogabili della legge del suo Paese di residenza.
+15.2 Per le controversie con un consumatore è competente il giudice del luogo di residenza o di domicilio elettivo del consumatore (art. 33, comma 2, lettera u, del Codice del consumo). Per ogni altra controversia è competente in via esclusiva il foro del luogo in cui il Licenziante ha la sede.
+
+16. DISPOSIZIONI FINALI
+16.1 Se una clausola è nulla o inefficace, le altre restano valide (art. 1419 c.c.); le nullità a tutela del consumatore operano solo a suo vantaggio.
+16.2 Il presente contratto è l'intero accordo tra le parti sul Software. Il testo italiano prevale su qualsiasi traduzione. Il mancato esercizio di un diritto da parte del Licenziante non costituisce rinuncia.
+
+APPROVAZIONE SPECIFICA (artt. 1341 e 1342 del codice civile)
+L'utente che agisce per scopi professionali dichiara di aver letto e di approvare specificamente le seguenti clausole: 4 (Limitazioni), 5.2 (correzione degli errori riservata al Licenziante), 6 (Esclusione di garanzia), 7 (Limitazione di responsabilità), 8.5 (obbligo di tenere indenne il Licenziante), 14.2 (risoluzione di diritto), 15.2 (foro competente).
+
+17. SISTEMI SUPPORTATI DA QUESTA VERSIONE
+- Windows 11 x64 (anche su PC ARM64, in emulazione x64) e Windows 10 x64 versione 1607 o successiva. Nota: Microsoft supporta ufficialmente .NET 10 su Windows 11 e sulle edizioni Windows 10 LTSC/IoT; Windows 10 22H2 Home/Pro non riceve più supporto da Microsoft (dal 14/10/2025): il Software è pensato per funzionarvi, ma senza supporto ufficiale del runtime. Il runtime .NET 10 è incluso nell'eseguibile: non serve installarlo.
+- macOS 12 o successivo, Mac con processore Intel (x64) e Apple Silicon (arm64): versione portable (.app in archivio zip) non firmata e non notarizzata, in anteprima e non ancora provata su un Mac reale. Su macOS le funzioni che modificano la configurazione del sistema (scheda di rete, manutenzione della rete) sono disattivate.
+- Non supportati in questa versione: Windows a 32 bit, Linux (previsto in versioni future).
+
+© 2026 iSINAPSi
+iSINAPSi · powered by Manuele overnext

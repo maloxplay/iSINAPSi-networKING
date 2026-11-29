@@ -1,0 +1,29 @@
+name: Proponi un miglioramento
+description: Un'idea o una funzione per iSINAPSi networKING
+title: "[Proposta] "
+labels: ["proposta"]
+body:
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Cosa proponi
+      description: Descrivi la funzione e il caso d'uso sul campo (apparato, produttore, situazione).
+    validations:
+      required: true
+  - type: dropdown
+    id: piattaforma
+    attributes:
+      label: Sistema
+      multiple: true
+      options:
+        - Windows
+        - macOS
+    validations:
+      required: false
+  - type: textarea
+    id: alternative
+    attributes:
+      label: Come lo fai oggi
+      description: Strumenti o procedure che usi adesso, se ce ne sono.
+    validations:
+      required: false
