@@ -4,7 +4,7 @@
 <p align="center"><b>Il coltellino svizzero per le reti</b> · per tecnici di rete · Windows e macOS · portable, nessuna installazione</p>
 
 <p align="center">
-  <a href="https://github.com/maloxplay/iSINAPSi-networKING/releases/tag/v0.1.0-alpha7"><img alt="Pre-release 0.1.0-alpha7" src="https://img.shields.io/badge/pre--release-0.1.0--alpha7-orange"></a>
+  <a href="https://github.com/maloxplay/iSINAPSi-networKING/releases/tag/v0.1.0-alpha8"><img alt="Pre-release 0.1.0-alpha8 per Windows" src="https://img.shields.io/badge/pre--release-0.1.0--alpha8%20Windows-orange"></a>
   <a href="https://github.com/maloxplay/iSINAPSi-networKING/releases"><img alt="Ultima versione" src="https://img.shields.io/github/v/release/maloxplay/iSINAPSi-networKING?include_prereleases&label=versione&color=6D28D9"></a>
   <img alt="Windows 10 e 11 x64" src="https://img.shields.io/badge/Windows-10%201607%2B%20%7C%2011%20x64-0EA5E9">
   <img alt="macOS Intel e Apple Silicon" src="https://img.shields.io/badge/macOS-Intel%20%7C%20Apple%20Silicon%20(anteprima)-lightgrey">
@@ -12,7 +12,7 @@
   <img alt="Non firmato digitalmente" src="https://img.shields.io/badge/firma%20digitale-no-lightgrey">
 </p>
 
-<p align="center"><a href="https://github.com/maloxplay/iSINAPSi-networKING/releases/tag/v0.1.0-alpha7"><b>⬇ Scarica la 0.1.0-alpha7 (pre-release)</b></a></p>
+<p align="center"><a href="https://github.com/maloxplay/iSINAPSi-networKING/releases/tag/v0.1.0-alpha8"><b>⬇ Windows: scarica la 0.1.0-alpha8 (pre-release)</b></a> · <a href="https://github.com/maloxplay/iSINAPSi-networKING/releases/tag/v0.1.0-alpha7">macOS: 0.1.0-alpha7 (anteprima)</a></p>
 
 > ## ⚠ Alpha per tecnici: leggi prima di usarla
 > **Il programma è fornito «così com'è» (AS IS), senza garanzie di alcun tipo. Lo usi a tuo rischio.**
@@ -39,8 +39,9 @@ Un'unica finestra in italiano con gli strumenti che un tecnico di rete usa sul c
 
 Le schermate usano dati di esempio.
 
-## Le funzioni della 0.1.0-alpha7
-- **Dispositivi**: scansione rapida (ping/ARP, DNS e NetBIOS, produttore dal MAC, porte principali) o approfondita (circa 1000 porte comuni, banner, titolo web, certificato TLS, SNMP v2c in sola lettura se indichi una community, mDNS, SSDP/UPnP), ritmo regolabile per non saturare le reti dei clienti, storico dei nuovi dispositivi, tasto destro per SSH, Telnet, web, RDP, VNC, ping, traceroute, Wake-on-LAN.
+## Le funzioni della 0.1.0-alpha8
+- **Novità 0.1.0-alpha8**: scansione molto più veloce (rilevamento in due fasi, tabella ARP letta in blocco, dispositivi mostrati subito; una /24 in circa 1 secondo nelle prove invece di 12-30), nuovo pulsante «✦ Lampo» (solo rilevamento) e correzione dell'errore alla chiusura con la X. Solo Windows per ora: la 0.1.0-alpha8 per macOS arriverà dopo i test.
+- **Dispositivi**: scansione lampo (solo rilevamento), rapida (ping/ARP, DNS e NetBIOS, produttore dal MAC, porte principali) o approfondita (circa 1000 porte comuni, banner, titolo web, certificato TLS, SNMP v2c in sola lettura se indichi una community, mDNS, SSDP/UPnP), ritmo regolabile per non saturare le reti dei clienti, storico dei nuovi dispositivi, tasto destro per SSH, Telnet, web, RDP, VNC, ping, traceroute, Wake-on-LAN.
 - **Terminale**: SSH con password, keyboard-interactive (anche OTP/MFA), chiavi OpenSSH/PEM e PPK v2/v3; algoritmi moderni di default e opzione «Apparati vecchi» segnalata; avviso se manca lo strict kex (Terrapin, CVE-2023-48795); Telnet e console seriale con predefiniti per produttore e BREAK.
 - **Scheda di rete** (Windows): IPv4 statico o DHCP, gateway, DNS, MTU, metrica, VLAN ID se esposto dal driver, IP temporaneo con ritorno automatico, profili e preset.
 - **Diagnostica**: ping continuo con jitter, traceroute MTR, DNS e DNSSEC, test porta TCP, test HTTP(S) con scadenza del certificato.
@@ -53,15 +54,15 @@ Su **macOS** (anteprima, non ancora provata su un Mac reale) sono disponibili le
 Elenco completo delle modifiche: [CHANGELOG](CHANGELOG.md).
 
 ## Download
-Dalla pagina della [**pre-release 0.1.0-alpha7**](https://github.com/maloxplay/iSINAPSi-networKING/releases/tag/v0.1.0-alpha7):
+| File | Sistema | Versione | Tipo |
+|---|---|---|---|
+| [`iSINAPSi-networKING-Portable-0.1.0-alpha8-win-x64.zip`](https://github.com/maloxplay/iSINAPSi-networKING/releases/download/v0.1.0-alpha8/iSINAPSi-networKING-Portable-0.1.0-alpha8-win-x64.zip) | Windows 10/11 x64 | [0.1.0-alpha8](https://github.com/maloxplay/iSINAPSi-networKING/releases/tag/v0.1.0-alpha8) | portable (zip) |
+| [`iSINAPSi-networKING-Portable-0.1.0-alpha7-osx-arm64.zip`](https://github.com/maloxplay/iSINAPSi-networKING/releases/download/v0.1.0-alpha7/iSINAPSi-networKING-Portable-0.1.0-alpha7-osx-arm64.zip) | macOS Apple Silicon | [0.1.0-alpha7](https://github.com/maloxplay/iSINAPSi-networKING/releases/tag/v0.1.0-alpha7) | portable (.app in zip, anteprima) |
+| [`iSINAPSi-networKING-Portable-0.1.0-alpha7-osx-x64.zip`](https://github.com/maloxplay/iSINAPSi-networKING/releases/download/v0.1.0-alpha7/iSINAPSi-networKING-Portable-0.1.0-alpha7-osx-x64.zip) | macOS Intel | [0.1.0-alpha7](https://github.com/maloxplay/iSINAPSi-networKING/releases/tag/v0.1.0-alpha7) | portable (.app in zip, anteprima) |
 
-| File | Sistema | Tipo |
-|---|---|---|
-| `iSINAPSi-networKING-Portable-0.1.0-alpha7-win-x64.zip` | Windows 10/11 x64 | portable (zip) |
-| `iSINAPSi-networKING-Portable-0.1.0-alpha7-osx-arm64.zip` | macOS Apple Silicon | portable (.app in zip, anteprima) |
-| `iSINAPSi-networKING-Portable-0.1.0-alpha7-osx-x64.zip` | macOS Intel | portable (.app in zip, anteprima) |
+La 0.1.0-alpha8 per macOS sarà pubblicata dopo i test; fino ad allora per Mac resta la 0.1.0-alpha7 (anteprima).
 
-I file **non sono firmati digitalmente** (né notarizzati su macOS): verifica le impronte con [SHA256SUMS-0.1.0-alpha7.txt](SHA256SUMS-0.1.0-alpha7.txt). In PowerShell: `Get-FileHash .\nomefile.zip -Algorithm SHA256`; su macOS: `shasum -a 256 nomefile.zip`.
+I file **non sono firmati digitalmente** (né notarizzati su macOS): verifica le impronte con [SHA256SUMS-0.1.0-alpha8.txt](SHA256SUMS-0.1.0-alpha8.txt) (Windows) e [SHA256SUMS-0.1.0-alpha7.txt](SHA256SUMS-0.1.0-alpha7.txt) (macOS). In PowerShell: `Get-FileHash .\nomefile.zip -Algorithm SHA256`; su macOS: `shasum -a 256 nomefile.zip`.
 - **Windows**: estrai lo zip e avvia `iSINAPSi-networKING.exe`. SmartScreen può mostrare «Windows ha protetto il PC»: dopo aver verificato l'impronta, «Ulteriori informazioni» › «Esegui comunque».
 - **macOS**: estrai lo zip, poi Control-clic su «iSINAPSi networKING.app» › Apri (oppure `xattr -cr "iSINAPSi networKING.app"`). Istruzioni in `LEGGIMI-macOS.txt` nello zip.
 

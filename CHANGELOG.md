@@ -1,6 +1,24 @@
 # Changelog
 Tutte le modifiche rilevanti di iSINAPSi™ networKING™. Formato ispirato a [Keep a Changelog](https://keepachangelog.com/it-IT/1.1.0/); versioni secondo [Semantic Versioning](https://semver.org/lang/it/).
 
+## [0.1.0-alpha8] – 2026-11-30 · solo Windows
+
+### Scansione più veloce
+- **Rilevamento in due fasi** come gli scanner più rapidi: prima tutti gli indirizzi (256 in parallelo, ping con timeout breve), poi nome DNS, NetBIOS, porte e SNMP solo degli host vivi, in parallelo tra loro e appena ciascun host è trovato.
+- **Tabella ARP del sistema letta in blocco** (Windows GetIpNetTable2; macOS un solo «arp -an») al posto di una richiesta ARP bloccante (SendARP) per ogni indirizzo, che con 256 indirizzi in parallelo esauriva i thread: nelle prove una /24 passa da 12-30 secondi a circa 1 secondo, con gli stessi dispositivi trovati, compresi quelli che bloccano il ping.
+- Fuori dalla subnet locale, chi non risponde al ping viene cercato sulle porte TCP 80, 443, 445, 22, 3389 (aperta o rifiutata = acceso).
+- I dispositivi **compaiono subito** in tabella e si completano mentre la scansione prosegue; interfaccia aggiornata a blocchi; avanzamento reale, tempo trascorso e Ferma.
+- Nuovo profilo **«✦ Lampo»**: solo rilevamento (ping, tabella ARP, TCP di riserva, produttore dal MAC, nome DNS), niente porte né NetBIOS.
+
+### Correzioni
+- Chiusura con la X: con il modulo Terminale mai aperto compariva «⚠ Errore: Object reference not set to an instance of an object.» e la finestra restava aperta. Ora ogni passo della chiusura è protetto, la finestra si chiude sempre e una scansione in corso viene fermata.
+
+### Pacchetti
+- Solo **Windows x64** (`iSINAPSi-networKING-Portable-0.1.0-alpha8-win-x64.zip`, `SHA256SUMS-0.1.0-alpha8.txt`). La 0.1.0-alpha8 per macOS sarà pubblicata dopo i test; per Mac resta la 0.1.0-alpha7.
+
+### Test
+- 623 test del nucleo, 248 dell'interfaccia (anche chiusura con la X e chiusura durante una scansione) e 17 test SSH live, tutti superati. Misure prima/dopo su una rete di prova con il comportamento ARP di Windows simulato; prova di avvio e chiusura dell'exe sotto Wine.
+
 ## [0.1.0-alpha7] – 2026-11-29 · prima versione pubblicata
 
 ### Licenza e primo avvio
