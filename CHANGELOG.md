@@ -1,6 +1,35 @@
 # Changelog
 Tutte le modifiche rilevanti di iSINAPSi™ networKING™. Formato ispirato a [Keep a Changelog](https://keepachangelog.com/it-IT/1.1.0/); versioni secondo [Semantic Versioning](https://semver.org/lang/it/).
 
+## [0.1.0-alpha14.2] – 2026-12-01 · solo Windows
+
+### Diagnostica avanzata
+- Nuova sezione: diagnostica Starlink locale (solo la richiesta ufficiale sul dispositivo in rete), MTU/MSS, traceroute visuale, lettore SNMP v1/v2c (community chiesta e mai salvata in chiaro), analisi VoIP (SIP/RTP, jitter RFC 3550, MOS con E-model G.107), console interna e qualche easter egg di laboratorio.
+- Ogni scheda ha la barra con percentuale reale e tempo, e l'esportazione CSV/HTML/PDF con il timbro del tecnico.
+
+### Interrompi / Esc
+- Ogni operazione lunga si ferma con «Ferma»/«Interrompi» o con il tasto Esc (nella pagina visibile). I risultati già raccolti restano visibili ed esportabili.
+- LLDP/CDP: durata configurabile (predefinito 65 s). «Interrompi» ferma subito la cattura di sistema, mostra i vicini già ricevuti e permette l'export parziale; i file temporanei vengono puliti anche chiudendo il programma.
+
+### Speed test e qualità della rete
+- Latenza presa dal tempo di connessione TCP, non da una richiesta completa; flussi (8–16) e durata adattivi finché la velocità si stabilizza; si ricordano gli ultimi server e si provano prima quelli italiani più vicini.
+- Qualità della rete: misura del percorso (ICMP e connessione TCP), jitter secondo RFC 3550; il cronometro della connessione copre solo il collegamento.
+
+### iSINAPSi networKING Terminatore
+- Zip portable a parte: trasforma qualsiasi computer Windows in un endpoint/server per la prova di banda e throughput sulla LAN, fra due macchine vere, senza hardware dedicato. Protocollo di iperf3 sulla porta 5201, scritto da zero; regola del firewall proposta all'avvio e tolta all'uscita.
+
+### Correzioni
+- Scansione porte: un aggiornamento della barra da un thread di lavoro chiudeva il programma dopo pochi secondi. La barra è ora utilizzabile da qualsiasi thread; la scansione è più robusta e «Ferma» a metà non lascia eccezioni.
+- Se un errore non recuperabile chiude comunque il programma, i dettagli finiscono in `Log\Diagnostica\crash-AAAA-MM-GG_HHMMSS.log` (cartella dati); su Windows compare un messaggio con il percorso e al riavvio una notifica lo ricorda.
+- Etichette delle porte neutre: 8291/8728/8729 (gestione e API del router) e 9100 «Stampa di rete (RAW)».
+
+### Pacchetti
+- **Windows x64**: `iSINAPSi-networKING-Portable-0.1.0-alpha14.2-win-x64.zip` (25.492.688 byte, SHA-256 `af9f141b1e32a250acdc519bbc246b2b3298a8c7cdf1c99fc399a32a0f873eba`) e `iSINAPSi-networKING-Terminatore-Portable-0.1.0-alpha14.2-win-x64.zip` (16.217.279 byte, SHA-256 `a8afdfc14ae5c17209858a0628ac6519b942b27c64834f56874f9df3bbd82b6b`), con `SHA256SUMS-0.1.0-alpha14.2.txt`. La 0.1.0-alpha14.2 per macOS sarà pubblicata dopo i test; per Mac resta la 0.1.0-alpha7 (anteprima).
+- Da questa versione il programma chiede i diritti di amministratore **una sola volta all'avvio**.
+
+### Test
+- 1616 controlli automatici del nucleo e 1257 dell'interfaccia, tutti superati (commit `122da48`).
+
 ## [0.1.0-alpha8] – 2026-11-30 · solo Windows
 
 ### Scansione più veloce

@@ -1,0 +1,2 @@
+af9f141b1e32a250acdc519bbc246b2b3298a8c7cdf1c99fc399a32a0f873eba  iSINAPSi-networKING-Portable-0.1.0-alpha14.2-win-x64.zip
+a8afdfc14ae5c17209858a0628ac6519b942b27c64834f56874f9df3bbd82b6b  iSINAPSi-networKING-Terminatore-Portable-0.1.0-alpha14.2-win-x64.zip
