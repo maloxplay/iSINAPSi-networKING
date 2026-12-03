@@ -12,12 +12,15 @@ Tutte le modifiche rilevanti di iSINAPSi™ networKING™. Formato ispirato a [K
 - Report CSV/HTML/PDF con i parametri effettivi di ogni host e timbro del tecnico.
 - **SETTING REMOTI non è ancora stato collaudato su un dominio Windows reale.**
 
-### Mappa di rete: tipo, velocità del cavo e file
-- Clic su un dispositivo: menu a tendina per cambiarne il tipo (router/gateway, switch, access point, host/server, stampante, telefono/VoIP, NAS, Starlink, telecamera, sconosciuto). La scelta è persistente.
-- Clic su un collegamento: menu per il tipo (cablato / wireless / tipo non rilevato). Sui cavi si sceglie anche la velocità (non specificata / 10M / 100M / 1G / 2,5G / 10G): il colore della linea la segue (palette distinta; il viola resta al wireless). Velocità non specificata = blu continuo standard. Se la velocità è nota con certezza (NIC locale) viene precompilata. Si può comunque scegliere un colore a mano. Le scelte restano nel JSON della mappa.
-- Stile predefinito: cavo blu continuo (o il colore della velocità se nota), wireless viola tratteggiato, tipo non rilevato grigio continuo sottile. La velocità non viene inventata.
-- Salva mappa / Salva come… in un file .mappa.json (con versione del formato) e Importa mappa… per riaprirla e modificarla. Le mappe salvate in precedenza restano valide. Un file vuoto o danneggiato viene rifiutato senza chiudere il programma.
-- La legenda e le didascalie (anche negli export bianco/nero) mostrano solo i tipi e le velocità realmente presenti, compresi i colori personalizzati.
+### Mappa di rete: strumenti a scomparsa, collegamenti e file
+- **Strumenti a scomparsa**: tutti i comandi sopra la mappa (scheda di rete, rilevamento, esporta CSV/HTML/PDF, vista e layout, selezione, salva/importa/stampa, aiuto e pannello «Collegamento») stanno in «▸ Strumenti mappa», chiuso all'avvio: resta una sola riga compatta e la mappa usa quasi tutta l'altezza. Si riapre con un clic (e da solo quando parte un rilevamento).
+- **Prima anteprima**: tutti i collegamenti sono **blu tratteggiati**. Il programma non indovina tipo né velocità, nemmeno per la scheda locale.
+- Clic su un **dispositivo**: menu a tendina per il tipo (router/gateway, switch, access point, host/server, stampante, telefono/VoIP, NAS, Starlink, telecamera, sconosciuto) e «Collega a…». La scelta è persistente.
+- Clic su un **collegamento**: menu per il tipo (predefinito blu tratteggiato / cablato / wireless). **Cablato** = linea continua, blu o del colore della **velocità** scelta (10M / 100M / 1G / 2,5G / 10G; il viola resta al wireless); **wireless** = viola tratteggiato; in ogni caso si può scegliere un colore a mano.
+- **Modifica a mano**: trascina i dispositivi per spostarli; «Collega dispositivi» (barra) o «Collega a…» (menu) creano un collegamento con due clic; «Cambia apparato a monte…» sposta il collegamento; «Rimuovi collegamento a mano» lo elimina (il dispositivo torna al gateway). Ogni dispositivo ha un solo apparato a monte e i cicli sono rifiutati.
+- **Salva mappa** / **Salva come…** in un file `.mappa.json` (formato 2: collegamenti a mano, tipo, velocità, colori, sfondo di stampa) e **Importa mappa…**. Le mappe precedenti (formato 1, anche senza versione) restano valide; i tipi dedotti automaticamente dalle versioni precedenti non vengono più mostrati, quelli impostati a mano restano. Un file vuoto o danneggiato viene rifiutato senza chiudere il programma.
+- La legenda e le didascalie mostrano solo i tipi e le velocità realmente presenti, compresi i colori personalizzati.
+- **Sfondo stampa** (accanto a Stampa A4/Orizzontale e nell'anteprima di stampa): **Bianco** (predefinito, risparmia inchiostro) o **Nero** (Matrix) per stampa, PDF, PNG e SVG della mappa; la scelta è salvata nelle impostazioni e nel file `.mappa.json`. A schermo la mappa resta scura.
 
 ### Sfondo dei grafici negli export
 - In Informazioni si sceglie lo sfondo Bianco (predefinito, adatto alla stampa) o Nero per tutti gli export HTML e PDF che contengono grafici; palette adattata. Impostazione persistente. Il CSV non ha grafici; i grafici a schermo restano sul tema scuro.
@@ -26,11 +29,11 @@ Tutte le modifiche rilevanti di iSINAPSi™ networKING™. Formato ispirato a [K
 - In tutta l'interfaccia e nei report la parola «PC» è sostituita da «host» (restano i nomi propri e le citazioni tecniche).
 
 ### Pacchetti
-- **Windows x64**: `iSINAPSi-networKING-Portable-0.1.0-alpha15-win-x64.zip` (25.569.700 byte, SHA-256 `5e7ccb29eda84cd3a7d63062727d69622db91c8a04d6e766ed4eba77abd1d895`) e `iSINAPSi-networKING-Terminatore-Portable-0.1.0-alpha15-win-x64.zip` (16.219.723 byte, SHA-256 `288a1d35da5a42e6093ca3cfdd60c3f451bca65ec4283666d69a6eeb2597d4cd`), con `SHA256SUMS-0.1.0-alpha15.txt`. Non è prevista una build macOS della 0.1.0-alpha15; per Mac resta la 0.1.0-alpha7 (anteprima).
+- **Windows x64**: `iSINAPSi-networKING-Portable-0.1.0-alpha15-win-x64.zip` (25.572.707 byte, SHA-256 `ee2551e6ac43f247a95e857f364137967e6c9f5820ca267129dd6936b125818a`) e `iSINAPSi-networKING-Terminatore-Portable-0.1.0-alpha15-win-x64.zip` (16.219.923 byte, SHA-256 `d2fef21f84609d2ea5491f8050c5ba24ec11baa98e82a04b6108850eedee5080`), con `SHA256SUMS-0.1.0-alpha15.txt`. Non è prevista una build macOS della 0.1.0-alpha15; per Mac resta la 0.1.0-alpha7 (anteprima).
 - I file non sono firmati digitalmente; SmartScreen può chiedere «Ulteriori informazioni» › «Esegui comunque» dopo la verifica dell'impronta.
 
 ### Test
-- 1862 controlli automatici del nucleo e 1401 dell'interfaccia, tutti superati (commit `fdd1920` nel repository dei sorgenti).
+- 1.897 controlli automatici del nucleo e 1.439 dell'interfaccia, tutti superati (commit `59e6d99` nel repository dei sorgenti).
 
 ## [0.1.0-alpha14.2] – 2026-12-01 · solo Windows
 

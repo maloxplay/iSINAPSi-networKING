@@ -1,2 +1,2 @@
-5e7ccb29eda84cd3a7d63062727d69622db91c8a04d6e766ed4eba77abd1d895  iSINAPSi-networKING-Portable-0.1.0-alpha15-win-x64.zip
-288a1d35da5a42e6093ca3cfdd60c3f451bca65ec4283666d69a6eeb2597d4cd  iSINAPSi-networKING-Terminatore-Portable-0.1.0-alpha15-win-x64.zip
+ee2551e6ac43f247a95e857f364137967e6c9f5820ca267129dd6936b125818a  iSINAPSi-networKING-Portable-0.1.0-alpha15-win-x64.zip
+d2fef21f84609d2ea5491f8050c5ba24ec11baa98e82a04b6108850eedee5080  iSINAPSi-networKING-Terminatore-Portable-0.1.0-alpha15-win-x64.zip
