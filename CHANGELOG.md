@@ -12,6 +12,10 @@ Tutte le modifiche rilevanti di iSINAPSi™ networKING™. Formato ispirato a [K
 - Report CSV/HTML/PDF con i parametri effettivi di ogni host e timbro del tecnico.
 - **SETTING REMOTI non è ancora stato collaudato su un dominio Windows reale.**
 
+### Mappa di rete: cablato e wireless, velocità
+- Le linee cablate sono continue, quelle Wi-Fi tratteggiate blu (l'1G cablato è magenta, così non collide). Il tipo si legge solo dalla NIC locale; il MAC/OUI di un host remoto non è affidabile e non viene usato.
+- Se la velocità non è nota (il caso tipico degli host remoti) la linea ha un colore viola distinto e l'etichetta «velocità sconosciuta», non più il grigio dei 100 Mbit/s. I colori di 10 / 100 / 1000 / 2,5G / 10G coincidono con la legenda, anche negli export a sfondo bianco o nero. La legenda e le didascalie mostrano solo i tipi di collegamento realmente presenti nella mappa, non quelli potenziali.
+
 ### Sfondo dei grafici negli export
 - In Informazioni si sceglie lo sfondo Bianco (predefinito, adatto alla stampa) o Nero per tutti gli export HTML e PDF che contengono grafici; palette adattata. Impostazione persistente. Il CSV non ha grafici; i grafici a schermo restano sul tema scuro.
 
@@ -19,11 +23,11 @@ Tutte le modifiche rilevanti di iSINAPSi™ networKING™. Formato ispirato a [K
 - In tutta l'interfaccia e nei report la parola «PC» è sostituita da «host» (restano i nomi propri e le citazioni tecniche).
 
 ### Pacchetti
-- **Windows x64**: `iSINAPSi-networKING-Portable-0.1.0-alpha15-win-x64.zip` (25.553.728 byte, SHA-256 `c1c52476c4356becc348d619c038c82131ac790d7925efb3fe177a95ae34d5ba`) e `iSINAPSi-networKING-Terminatore-Portable-0.1.0-alpha15-win-x64.zip` (16.217.218 byte, SHA-256 `d1aa395870eb4961c92c6800c48bdbb4dc9c1cc0a576d194400dc15fcebff087`), con `SHA256SUMS-0.1.0-alpha15.txt`. Non è prevista una build macOS della 0.1.0-alpha15; per Mac resta la 0.1.0-alpha7 (anteprima).
+- **Windows x64**: `iSINAPSi-networKING-Portable-0.1.0-alpha15-win-x64.zip` (25.554.334 byte, SHA-256 `86e7e0be6d47d0325fef851938e64466a82d919514ca726b468549b9e8d09b7e`) e `iSINAPSi-networKING-Terminatore-Portable-0.1.0-alpha15-win-x64.zip` (16.217.218 byte, SHA-256 `3083f2f4f341f7f59b07423d844ab543209eb0462a4d20639b587896e8916555`), con `SHA256SUMS-0.1.0-alpha15.txt`. Non è prevista una build macOS della 0.1.0-alpha15; per Mac resta la 0.1.0-alpha7 (anteprima).
 - I file non sono firmati digitalmente; SmartScreen può chiedere «Ulteriori informazioni» › «Esegui comunque» dopo la verifica dell'impronta.
 
 ### Test
-- 1796 controlli automatici del nucleo e 1376 dell'interfaccia, tutti superati (commit `3e4269c` nel repository dei sorgenti).
+- 1843 controlli automatici del nucleo e 1376 dell'interfaccia, tutti superati (commit `dfb7740` nel repository dei sorgenti).
 
 ## [0.1.0-alpha14.2] – 2026-12-01 · solo Windows
 
