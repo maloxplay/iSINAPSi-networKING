@@ -12,12 +12,12 @@ Tutte le modifiche rilevanti di iSINAPSi™ networKING™. Formato ispirato a [K
 - Report CSV/HTML/PDF con i parametri effettivi di ogni host e timbro del tecnico.
 - **SETTING REMOTI non è ancora stato collaudato su un dominio Windows reale.**
 
-### Mappa di rete: tipo di collegamento e colori
-- Lo stile predefinito dipende dal tipo, non dalla velocità: cavo blu continuo, wireless viola tratteggiato. Il tipo si legge solo dalla NIC locale; il MAC/OUI di un host remoto non è affidabile e non viene usato.
-- Se il tipo non è determinato, la linea è grigio continuo sottile con l'etichetta «tipo non rilevato». Si può impostare a mano come cablato o wireless.
-- Il colore si può scegliere a mano (palette ad alto contrasto, per singolo collegamento o per tutti i collegamenti di un tipo). Se non si cambia nulla restano i colori standard. Pulsante «Ripristina colori standard». Le scelte sono persistenti nel JSON della mappa.
-- La velocità, solo se è realmente nota, può comparire come etichetta o suggerimento; non viene inventata e non colora più la linea.
-- La legenda e le didascalie (anche negli export a sfondo bianco o nero) mostrano solo i tipi e i colori realmente presenti, compresi quelli personalizzati. Il viola è scelto per restare leggibile su bianco e su nero.
+### Mappa di rete: tipo, velocità del cavo e file
+- Clic su un dispositivo: menu a tendina per cambiarne il tipo (router/gateway, switch, access point, host/server, stampante, telefono/VoIP, NAS, Starlink, telecamera, sconosciuto). La scelta è persistente.
+- Clic su un collegamento: menu per il tipo (cablato / wireless / tipo non rilevato). Sui cavi si sceglie anche la velocità (non specificata / 10M / 100M / 1G / 2,5G / 10G): il colore della linea la segue (palette distinta; il viola resta al wireless). Velocità non specificata = blu continuo standard. Se la velocità è nota con certezza (NIC locale) viene precompilata. Si può comunque scegliere un colore a mano. Le scelte restano nel JSON della mappa.
+- Stile predefinito: cavo blu continuo (o il colore della velocità se nota), wireless viola tratteggiato, tipo non rilevato grigio continuo sottile. La velocità non viene inventata.
+- Salva mappa / Salva come… in un file .mappa.json (con versione del formato) e Importa mappa… per riaprirla e modificarla. Le mappe salvate in precedenza restano valide. Un file vuoto o danneggiato viene rifiutato senza chiudere il programma.
+- La legenda e le didascalie (anche negli export bianco/nero) mostrano solo i tipi e le velocità realmente presenti, compresi i colori personalizzati.
 
 ### Sfondo dei grafici negli export
 - In Informazioni si sceglie lo sfondo Bianco (predefinito, adatto alla stampa) o Nero per tutti gli export HTML e PDF che contengono grafici; palette adattata. Impostazione persistente. Il CSV non ha grafici; i grafici a schermo restano sul tema scuro.
@@ -26,11 +26,11 @@ Tutte le modifiche rilevanti di iSINAPSi™ networKING™. Formato ispirato a [K
 - In tutta l'interfaccia e nei report la parola «PC» è sostituita da «host» (restano i nomi propri e le citazioni tecniche).
 
 ### Pacchetti
-- **Windows x64**: `iSINAPSi-networKING-Portable-0.1.0-alpha15-win-x64.zip` (25.558.607 byte, SHA-256 `5dc96c10032aee7a93f3a39ca2e62dc740a450cd52069105b9b9fcabff09d468`) e `iSINAPSi-networKING-Terminatore-Portable-0.1.0-alpha15-win-x64.zip` (16.217.229 byte, SHA-256 `bbe87637a1f6c3dae3c836e928f496b935bc8f6d60b61f1b5b21eb53dc5c86e6`), con `SHA256SUMS-0.1.0-alpha15.txt`. Non è prevista una build macOS della 0.1.0-alpha15; per Mac resta la 0.1.0-alpha7 (anteprima).
+- **Windows x64**: `iSINAPSi-networKING-Portable-0.1.0-alpha15-win-x64.zip` (25.569.700 byte, SHA-256 `5e7ccb29eda84cd3a7d63062727d69622db91c8a04d6e766ed4eba77abd1d895`) e `iSINAPSi-networKING-Terminatore-Portable-0.1.0-alpha15-win-x64.zip` (16.219.723 byte, SHA-256 `288a1d35da5a42e6093ca3cfdd60c3f451bca65ec4283666d69a6eeb2597d4cd`), con `SHA256SUMS-0.1.0-alpha15.txt`. Non è prevista una build macOS della 0.1.0-alpha15; per Mac resta la 0.1.0-alpha7 (anteprima).
 - I file non sono firmati digitalmente; SmartScreen può chiedere «Ulteriori informazioni» › «Esegui comunque» dopo la verifica dell'impronta.
 
 ### Test
-- 1848 controlli automatici del nucleo e 1387 dell'interfaccia, tutti superati (commit `8be205b` nel repository dei sorgenti).
+- 1862 controlli automatici del nucleo e 1401 dell'interfaccia, tutti superati (commit `fdd1920` nel repository dei sorgenti).
 
 ## [0.1.0-alpha14.2] – 2026-12-01 · solo Windows
 
