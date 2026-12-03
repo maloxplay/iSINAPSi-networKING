@@ -12,9 +12,12 @@ Tutte le modifiche rilevanti di iSINAPSi™ networKING™. Formato ispirato a [K
 - Report CSV/HTML/PDF con i parametri effettivi di ogni host e timbro del tecnico.
 - **SETTING REMOTI non è ancora stato collaudato su un dominio Windows reale.**
 
-### Mappa di rete: cablato e wireless, velocità
-- Le linee cablate sono continue, quelle Wi-Fi tratteggiate blu (l'1G cablato è magenta, così non collide). Il tipo si legge solo dalla NIC locale; il MAC/OUI di un host remoto non è affidabile e non viene usato.
-- Se la velocità non è nota (il caso tipico degli host remoti) la linea ha un colore viola distinto e l'etichetta «velocità sconosciuta», non più il grigio dei 100 Mbit/s. I colori di 10 / 100 / 1000 / 2,5G / 10G coincidono con la legenda, anche negli export a sfondo bianco o nero. La legenda e le didascalie mostrano solo i tipi di collegamento realmente presenti nella mappa, non quelli potenziali.
+### Mappa di rete: tipo di collegamento e colori
+- Lo stile predefinito dipende dal tipo, non dalla velocità: cavo blu continuo, wireless viola tratteggiato. Il tipo si legge solo dalla NIC locale; il MAC/OUI di un host remoto non è affidabile e non viene usato.
+- Se il tipo non è determinato, la linea è grigio continuo sottile con l'etichetta «tipo non rilevato». Si può impostare a mano come cablato o wireless.
+- Il colore si può scegliere a mano (palette ad alto contrasto, per singolo collegamento o per tutti i collegamenti di un tipo). Se non si cambia nulla restano i colori standard. Pulsante «Ripristina colori standard». Le scelte sono persistenti nel JSON della mappa.
+- La velocità, solo se è realmente nota, può comparire come etichetta o suggerimento; non viene inventata e non colora più la linea.
+- La legenda e le didascalie (anche negli export a sfondo bianco o nero) mostrano solo i tipi e i colori realmente presenti, compresi quelli personalizzati. Il viola è scelto per restare leggibile su bianco e su nero.
 
 ### Sfondo dei grafici negli export
 - In Informazioni si sceglie lo sfondo Bianco (predefinito, adatto alla stampa) o Nero per tutti gli export HTML e PDF che contengono grafici; palette adattata. Impostazione persistente. Il CSV non ha grafici; i grafici a schermo restano sul tema scuro.
@@ -23,11 +26,11 @@ Tutte le modifiche rilevanti di iSINAPSi™ networKING™. Formato ispirato a [K
 - In tutta l'interfaccia e nei report la parola «PC» è sostituita da «host» (restano i nomi propri e le citazioni tecniche).
 
 ### Pacchetti
-- **Windows x64**: `iSINAPSi-networKING-Portable-0.1.0-alpha15-win-x64.zip` (25.554.334 byte, SHA-256 `86e7e0be6d47d0325fef851938e64466a82d919514ca726b468549b9e8d09b7e`) e `iSINAPSi-networKING-Terminatore-Portable-0.1.0-alpha15-win-x64.zip` (16.217.218 byte, SHA-256 `3083f2f4f341f7f59b07423d844ab543209eb0462a4d20639b587896e8916555`), con `SHA256SUMS-0.1.0-alpha15.txt`. Non è prevista una build macOS della 0.1.0-alpha15; per Mac resta la 0.1.0-alpha7 (anteprima).
+- **Windows x64**: `iSINAPSi-networKING-Portable-0.1.0-alpha15-win-x64.zip` (25.558.607 byte, SHA-256 `5dc96c10032aee7a93f3a39ca2e62dc740a450cd52069105b9b9fcabff09d468`) e `iSINAPSi-networKING-Terminatore-Portable-0.1.0-alpha15-win-x64.zip` (16.217.229 byte, SHA-256 `bbe87637a1f6c3dae3c836e928f496b935bc8f6d60b61f1b5b21eb53dc5c86e6`), con `SHA256SUMS-0.1.0-alpha15.txt`. Non è prevista una build macOS della 0.1.0-alpha15; per Mac resta la 0.1.0-alpha7 (anteprima).
 - I file non sono firmati digitalmente; SmartScreen può chiedere «Ulteriori informazioni» › «Esegui comunque» dopo la verifica dell'impronta.
 
 ### Test
-- 1843 controlli automatici del nucleo e 1376 dell'interfaccia, tutti superati (commit `dfb7740` nel repository dei sorgenti).
+- 1848 controlli automatici del nucleo e 1387 dell'interfaccia, tutti superati (commit `8be205b` nel repository dei sorgenti).
 
 ## [0.1.0-alpha14.2] – 2026-12-01 · solo Windows
 
