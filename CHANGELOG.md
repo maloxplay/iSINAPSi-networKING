@@ -13,14 +13,16 @@ Tutte le modifiche rilevanti di iSINAPSi™ networKING™. Formato ispirato a [K
 - **SETTING REMOTI non è ancora stato collaudato su un dominio Windows reale.**
 
 ### Mappa di rete: strumenti a scomparsa, collegamenti e file
-- **Strumenti a scomparsa**: tutti i comandi sopra la mappa (scheda di rete, rilevamento, esporta CSV/HTML/PDF, vista e layout, selezione, salva/importa/stampa, aiuto e pannello «Collegamento») stanno in «▸ Strumenti mappa», chiuso all'avvio: resta una sola riga compatta e la mappa usa quasi tutta l'altezza. Si riapre con un clic (e da solo quando parte un rilevamento).
-- **Prima anteprima**: tutti i collegamenti sono **blu tratteggiati**. Il programma non indovina tipo né velocità, nemmeno per la scheda locale.
-- Clic su un **dispositivo**: menu a tendina per il tipo (router/gateway, switch, access point, host/server, stampante, telefono/VoIP, NAS, Starlink, telecamera, sconosciuto) e «Collega a…». La scelta è persistente.
-- Clic su un **collegamento**: menu per il tipo (predefinito blu tratteggiato / cablato / wireless). **Cablato** = linea continua, blu o del colore della **velocità** scelta (10M / 100M / 1G / 2,5G / 10G; il viola resta al wireless); **wireless** = viola tratteggiato; in ogni caso si può scegliere un colore a mano.
-- **Modifica a mano**: trascina i dispositivi per spostarli; «Collega dispositivi» (barra) o «Collega a…» (menu) creano un collegamento con due clic; «Cambia apparato a monte…» sposta il collegamento; «Rimuovi collegamento a mano» lo elimina (il dispositivo torna al gateway). Ogni dispositivo ha un solo apparato a monte e i cicli sono rifiutati.
-- **Salva mappa** / **Salva come…** in un file `.mappa.json` (formato 2: collegamenti a mano, tipo, velocità, colori, sfondo di stampa) e **Importa mappa…**. Le mappe precedenti (formato 1, anche senza versione) restano valide; i tipi dedotti automaticamente dalle versioni precedenti non vengono più mostrati, quelli impostati a mano restano. Un file vuoto o danneggiato viene rifiutato senza chiudere il programma.
+- **Strumenti a scomparsa**: tutti i comandi sopra la mappa (scheda di rete, rilevamento, esporta CSV/HTML/PDF, vista e layout, selezione, salva/importa/stampa, aiuto, «Elimina tutti i collegamenti» e pannello «Collegamento») stanno in «▸ Strumenti mappa», chiuso all'avvio: resta una sola riga compatta e la mappa usa quasi tutta l'altezza. Si riapre con un clic (e da solo quando parte un rilevamento).
+- **Prima anteprima**: tutti i collegamenti sono **grigi tratteggiati**. Il programma non indovina tipo né velocità, nemmeno per la scheda locale, e non scrive commenti come «tipo non rilevato».
+- Clic su un **dispositivo**: menu a tendina per il tipo (router/gateway, switch, access point, firewall, server, host/client, smartphone, stampante, telefono/VoIP, centralino (PBX), controller (Wi-Fi/AP), NAS, Starlink, telecamera, sconosciuto), ciascuno con la sua icona in stile Matrix; «Collega a…», «Copia» (IP, MAC, nome) ed «Elimina i collegamenti di questo dispositivo». La scelta è persistente e compare in legenda, tabelle ed export (CSV, HTML, PDF, PNG, SVG).
+- Clic su un **collegamento**: menu per il tipo (predefinito grigio tratteggiato / cablato / wireless). **Cablato** = linea continua, blu o del colore della **velocità** scelta (10M / 100M / 1G / 2,5G / 10G; il viola resta al wireless); **wireless** = viola tratteggiato; in ogni caso si può scegliere un colore a mano. «Elimina questo collegamento» funziona su **qualsiasi** linea, anche rilevata: il dispositivo resta senza collegamento a monte e **non** torna al gateway.
+- **Modifica a mano**: trascina i dispositivi per spostarli; «Collega dispositivi» (barra) o «Collega a…» (menu) disegnano una linea con due clic; «Cambia apparato a monte…» sposta il collegamento principale. Un dispositivo può **non avere nessun collegamento**. Il **secondo** collegamento disegnato su un dispositivo è un **collegamento aggiuntivo (ridondante)**, con tipo, velocità e colore propri; fra gli stessi due dispositivi non si duplica. «**Elimina tutti i collegamenti**» (con conferma) riparte da zero, i dispositivi restano. Il collegamento principale resta un albero (nessun ciclo); i collegamenti aggiuntivi non hanno questo vincolo. Limite: il layout automatico (Albero/Stella) segue solo i collegamenti principali; i dispositivi senza collegamento vanno in una fila sotto la mappa.
+- **Salva mappa** / **Salva come…** in un file `.mappa.json` (formato 3: collegamenti a mano, dispositivi senza collegamento, collegamenti ridondanti, tipo, velocità, colori, sfondo di stampa) e **Importa mappa…**. Le mappe precedenti (formati 1 e 2, anche senza versione) restano valide; i tipi dedotti automaticamente dalle versioni precedenti non vengono più mostrati, quelli impostati a mano restano. Un file vuoto o danneggiato viene rifiutato senza chiudere il programma.
 - La legenda e le didascalie mostrano solo i tipi e le velocità realmente presenti, compresi i colori personalizzati.
 - **Sfondo stampa** (accanto a Stampa A4/Orizzontale e nell'anteprima di stampa): **Bianco** (predefinito, risparmia inchiostro) o **Nero** (Matrix) per stampa, PDF, PNG e SVG della mappa; la scelta è salvata nelle impostazioni e nel file `.mappa.json`. A schermo la mappa resta scura.
+- **Tasto destro → Copia** nelle schede di rete (nome, IP, MAC, gateway, DNS, riga e tabella), nell'elenco dei dispositivi (IP, MAC, nome host, produttore, riga con tabulazioni), nelle tabelle (Wi-Fi, «Collegamenti tra apparati») e nel menu dispositivo della mappa.
+- **Schede di rete**: un «gateway» fuori dalla sottorete della scheda (tipico della scheda virtuale ZeroTier) non è più mostrato come gateway predefinito né validato come errore; networKING non riattiva mai da solo una scheda virtuale (se ZeroTier One la riattiva, è il servizio ZeroTier a farlo, e il programma lo segnala).
 
 ### Sfondo dei grafici negli export
 - In Informazioni si sceglie lo sfondo Bianco (predefinito, adatto alla stampa) o Nero per tutti gli export HTML e PDF che contengono grafici; palette adattata. Impostazione persistente. Il CSV non ha grafici; i grafici a schermo restano sul tema scuro.
@@ -29,11 +31,11 @@ Tutte le modifiche rilevanti di iSINAPSi™ networKING™. Formato ispirato a [K
 - In tutta l'interfaccia e nei report la parola «PC» è sostituita da «host» (restano i nomi propri e le citazioni tecniche).
 
 ### Pacchetti
-- **Windows x64**: `iSINAPSi-networKING-Portable-0.1.0-alpha15-win-x64.zip` (25.572.707 byte, SHA-256 `ee2551e6ac43f247a95e857f364137967e6c9f5820ca267129dd6936b125818a`) e `iSINAPSi-networKING-Terminatore-Portable-0.1.0-alpha15-win-x64.zip` (16.219.923 byte, SHA-256 `d2fef21f84609d2ea5491f8050c5ba24ec11baa98e82a04b6108850eedee5080`), con `SHA256SUMS-0.1.0-alpha15.txt`. Non è prevista una build macOS della 0.1.0-alpha15; per Mac resta la 0.1.0-alpha7 (anteprima).
+- **Windows x64**: `iSINAPSi-networKING-Portable-0.1.0-alpha15-win-x64.zip` (25.584.805 byte, SHA-256 `d16f94687edd4cd554e9c83089eccc7dfe2d8b9416ad5c278149b91e8bd34ea1`) e `iSINAPSi-networKING-Terminatore-Portable-0.1.0-alpha15-win-x64.zip` (16.219.914 byte, SHA-256 `6a1303eb80b1348e603a914b1edc38951e1d4717954a7347e50bd3655be00d05`), con `SHA256SUMS-0.1.0-alpha15.txt`. Non è prevista una build macOS della 0.1.0-alpha15; per Mac resta la 0.1.0-alpha7 (anteprima).
 - I file non sono firmati digitalmente; SmartScreen può chiedere «Ulteriori informazioni» › «Esegui comunque» dopo la verifica dell'impronta.
 
 ### Test
-- 1.897 controlli automatici del nucleo e 1.439 dell'interfaccia, tutti superati (commit `59e6d99` nel repository dei sorgenti).
+- 1.957 controlli automatici del nucleo e 1.466 dell'interfaccia, tutti superati (commit `d6aa4b3b44beafb0412230a4a64f52b8b650e64a` nel repository dei sorgenti).
 
 ## [0.1.0-alpha14.2] – 2026-12-01 · solo Windows
 
@@ -62,7 +64,7 @@ Tutte le modifiche rilevanti di iSINAPSi™ networKING™. Formato ispirato a [K
 - Da questa versione il programma chiede i diritti di amministratore **una sola volta all'avvio**.
 
 ### Test
-- 1616 controlli automatici del nucleo e 1257 dell'interfaccia, tutti superati (commit `122da48`).
+- 1.957 controlli automatici del nucleo e 1.466 dell'interfaccia, tutti superati (commit `d6aa4b3b44beafb0412230a4a64f52b8b650e64a` nel repository dei sorgenti).
 
 ## [0.1.0-alpha8] – 2026-11-30 · solo Windows
 
