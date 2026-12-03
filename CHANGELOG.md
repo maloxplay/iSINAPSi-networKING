@@ -1,6 +1,30 @@
 # Changelog
 Tutte le modifiche rilevanti di iSINAPSi™ networKING™. Formato ispirato a [Keep a Changelog](https://keepachangelog.com/it-IT/1.1.0/); versioni secondo [Semantic Versioning](https://semver.org/lang/it/).
 
+## [0.1.0-alpha15] – 2026-12-03 · solo Windows
+
+### SETTING REMOTI
+- Nuova sezione: cambio di DNS primario, DNS secondario e gateway su più host Windows del dominio, da remoto, con le credenziali dell'utente già connesso (nessuna password salvata). Destinazioni: elenco di IP, intervalli e reti CIDR (fino a 1024 host), importazione dalla scansione, voce nel tasto destro dei dispositivi.
+- WMI/CIM remoto (`Win32_NetworkAdapterConfiguration`) via DCOM (predefinito) o WinRM, con Windows PowerShell 5.1. «Prova» (sola lettura e anteprima) → conferma esplicita → prima i DNS, poi il gateway, poi rilettura → registro JSON per il ripristino. Solo la scheda attiva con l'IP indicato; schede in DHCP saltate (opzione esplicita per i soli DNS).
+- Caselle globali per scegliere quali parametri cambiare; valori individuali per host con controllo per riga e pulsante «Usa valori globali».
+- Elenco «Host da includere» con casella di spunta, comandi Tutti / Nessuno / Inverti / Solo raggiungibili / Solo con porta 135/445, filtro, Maiusc+clic e Ctrl+clic. Solo gli host spuntati entrano in Prova, Applica e Ripristino.
+- Pulsante evidenziato «Ripristina configurazione precedente…» accanto ad «Applica…», acceso appena esiste un registro; anteprima, conferma, solo sugli host spuntati.
+- Report CSV/HTML/PDF con i parametri effettivi di ogni host e timbro del tecnico.
+- **SETTING REMOTI non è ancora stato collaudato su un dominio Windows reale.**
+
+### Sfondo dei grafici negli export
+- In Informazioni si sceglie lo sfondo Bianco (predefinito, adatto alla stampa) o Nero per tutti gli export HTML e PDF che contengono grafici; palette adattata. Impostazione persistente. Il CSV non ha grafici; i grafici a schermo restano sul tema scuro.
+
+### Altre modifiche
+- In tutta l'interfaccia e nei report la parola «PC» è sostituita da «host» (restano i nomi propri e le citazioni tecniche).
+
+### Pacchetti
+- **Windows x64**: `iSINAPSi-networKING-Portable-0.1.0-alpha15-win-x64.zip` (25.553.728 byte, SHA-256 `c1c52476c4356becc348d619c038c82131ac790d7925efb3fe177a95ae34d5ba`) e `iSINAPSi-networKING-Terminatore-Portable-0.1.0-alpha15-win-x64.zip` (16.217.218 byte, SHA-256 `d1aa395870eb4961c92c6800c48bdbb4dc9c1cc0a576d194400dc15fcebff087`), con `SHA256SUMS-0.1.0-alpha15.txt`. Non è prevista una build macOS della 0.1.0-alpha15; per Mac resta la 0.1.0-alpha7 (anteprima).
+- I file non sono firmati digitalmente; SmartScreen può chiedere «Ulteriori informazioni» › «Esegui comunque» dopo la verifica dell'impronta.
+
+### Test
+- 1796 controlli automatici del nucleo e 1376 dell'interfaccia, tutti superati (commit `3e4269c` nel repository dei sorgenti).
+
 ## [0.1.0-alpha14.2] – 2026-12-01 · solo Windows
 
 ### Diagnostica avanzata
